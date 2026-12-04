@@ -8,4 +8,13 @@ Coding test in LeetCode(https://leetcode.com/)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0006-zigzag-conversion](https://github.com/MinDongRyul/LeetCode/tree/main/0006-zigzag-conversion/) | Medium |
+| [0043-multiply-strings](https://github.com/MinDongRyul/LeetCode/tree/main/0043-multiply-strings/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0043-multiply-strings](https://github.com/MinDongRyul/LeetCode/tree/main/0043-multiply-strings/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0043-multiply-strings](https://github.com/MinDongRyul/LeetCode/tree/main/0043-multiply-strings/) | Medium |
 <!---LeetCode Topics End-->
