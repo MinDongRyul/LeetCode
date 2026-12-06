@@ -10,10 +10,12 @@ Coding test in LeetCode(https://leetcode.com/)
 | [0006-zigzag-conversion](https://github.com/MinDongRyul/LeetCode/tree/main/0006-zigzag-conversion/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MinDongRyul/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0043-multiply-strings](https://github.com/MinDongRyul/LeetCode/tree/main/0043-multiply-strings/) | Medium |
+| [0168-excel-sheet-column-title](https://github.com/MinDongRyul/LeetCode/tree/main/0168-excel-sheet-column-title/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/MinDongRyul/LeetCode/tree/main/0043-multiply-strings/) | Medium |
+| [0168-excel-sheet-column-title](https://github.com/MinDongRyul/LeetCode/tree/main/0168-excel-sheet-column-title/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
